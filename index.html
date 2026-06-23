@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature Converter</title>
+    <meta name="description" content="A beautiful and dynamic temperature converter application." />
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <div class="converter-card">
+        <h1>Temperature Converter</h1>
+        <p class="subtitle">Convert between Celsius and Fahrenheit instantly</p>
+        
+        <div class="input-group">
+          <label for="celsius">Celsius (°C)</label>
+          <input type="number" id="celsius" placeholder="Enter Celsius..." step="any" />
+        </div>
+        
+        <div class="exchange-icon">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 3 21 3 21 8"></polyline>
+            <line x1="4" y1="14" x2="21" y2="3"></line>
+            <polyline points="8 21 3 21 3 16"></polyline>
+            <line x1="20" y1="10" x2="3" y2="21"></line>
+          </svg>
+        </div>
+
+        <div class="input-group">
+          <label for="fahrenheit">Fahrenheit (°F)</label>
+          <input type="number" id="fahrenheit" placeholder="Enter Fahrenheit..." step="any" />
+        </div>
+        
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
